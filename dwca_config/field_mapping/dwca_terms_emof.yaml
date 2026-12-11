@@ -142,7 +142,7 @@ dwcaEmofContent:
         measurementUnitID: "http://vocab.nerc.ac.uk/collection/P06/current/XXXX/"
         sourceKey: method_reference_code
       - measurementType: Method documentation
-        measurementTypeID: "https://vocab.nerc.ac.uk/collection/P01/current/DSSPMT01/" 
+        measurementTypeID: "http://vocab.nerc.ac.uk/collection/P01/current/DSSPMT01/" 
         measurementUnit: Not applicable
         measurementUnitID: "http://vocab.nerc.ac.uk/collection/P06/current/XXXX/"
         sourceKey: method_documentation
@@ -840,4 +840,10 @@ dwcaEmofContent:
         measurementUnit: Not applicable
         measurementUnitID: "http://vocab.nerc.ac.uk/collection/P06/current/XXXX/"
         sourceKey: reported_authority
+
+      - measurementType: Image ID
+        measurementTypeID: 
+        measurementUnit: Not applicable
+        measurementUnitID: "http://vocab.nerc.ac.uk/collection/P06/current/XXXX/"
+        sourceKey: image_id
 
